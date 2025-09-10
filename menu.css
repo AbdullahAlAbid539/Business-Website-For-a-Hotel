@@ -1,0 +1,638 @@
+/* This is Menu section CSS */
+
+*{
+    margin: 0;
+    padding: 0%;
+}
+.main_menu{
+    height: 75px;
+    display: flex;
+}
+body{
+    background-color: wheat;
+}
+
+
+/* This is logo section of Menu Bar */
+
+
+.logo{
+    width: 20%;
+}
+.logo img{
+    width: 119px;
+}
+
+
+/* This Menu Item CSS List of Menu Bar */
+
+
+.item{
+    width: 60%;
+}
+
+.item ul{
+    text-align: center;
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    gap: 35px;
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    transform: scale(0.7);
+}
+.item ul .ho{
+    text-decoration: none;
+    color: black;
+    display: inline-block;
+    padding: 15px;
+    transition: 0.3s;
+}
+.item ul .Ab{
+    text-decoration: none;
+    color: black;
+    display: inline-block;
+    padding: 15px;
+    transition: 0.3s;
+}
+.item ul .Co{
+    text-decoration: none;
+    color: black;
+    display: inline-block;
+    padding: 15px;
+    transition: 0.3s;
+}
+.item ul .Se{
+    text-decoration: none;
+    color: black;
+    display: inline-block;
+    padding: 15px;
+    transition: 0.3s;
+}
+.item ul .ho:hover{
+    text-decoration: none;
+    background-color: red;
+}
+.item ul .Ab:hover{
+    text-decoration: none;
+    background-color: blue;
+}
+.item ul .Co:hover{
+    text-decoration: none;
+    background-color: green;
+}
+.item ul .Se:hover{
+    text-decoration: none;
+    background-color: gold;
+}
+
+
+
+/* THIS IS BTN AREA CSS MENU OF MENU BAR */
+
+.btn{
+    width: 20%;
+    text-align: right;
+}
+.btn a{
+    text-decoration: none;
+    color: black;
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    display: inline-block;
+    padding: 15px;
+    transition: 0.3s;
+    transform: scale(0.9);
+}
+.btn a:hover{
+    text-decoration: none;
+    background-color: aqua;
+}
+
+
+/* THIS IS BANNER SECTION AREA CSS FOR BANNER SECTION */
+
+.bannerSec{
+    height: 500px;
+    width: 100%;
+    background-image: url(pic/pexels-pixabay-276092.jpg);
+    background-size: cover;
+    background-repeat: round;
+    color: white;
+    text-align: center;
+    justify-content: center;
+    font-size: 35px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+}
+.bannerSec .over{
+    height: 300px;
+    width: 100%;
+    color: white;
+    text-align: center;
+    justify-content: center;
+    font-size: 35px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    padding: 100px 0;
+    background-color: rgb(0,0,0,.4);
+}
+.bannerSec .over h1{
+    font-size: 35px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+    color: white;
+}
+.bannerSec .over {
+    font-size: 27px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+}
+
+.bannerSec .over a{
+    text-decoration: none;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    color: white;
+    background-color: black;
+    border: 10px;
+    padding: 10px 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.bannerSec .over a:hover{
+    background-color: white;
+    color: black;
+}
+
+
+
+/* THIS IS ABOUT SECTION CSS */
+
+.AboutSec{
+    height: 500px;
+    width: 100%;
+    font-size: 35px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+    margin-top: 40px;
+    height: 300px;
+    width: 100%;
+}
+.AboutSec .AbMain{
+    display: flex;
+}
+
+.AboutSec .abSe{
+    height: 300px;
+    width: 50%;
+}
+.AboutSec .abSe img{
+    margin-top: 25px;
+    height: 300px;
+    width: 100%;
+}
+.AboutSec .abSe1{
+    margin-top: 25px;
+    height: 300px;
+    width: 50%;
+    margin-left: 20px;
+}
+.AboutSec .abSe1 h2{
+    font-size: 45px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    text-align: left;
+    margin-bottom: 20px;
+}
+.AboutSec .abSe1 .abSe1_p{
+    font-size: 25px;
+    font-weight: 500;
+    font-family: "Poppins", sans-serif;
+    text-align: left;
+    margin-bottom: 10px;
+}
+.AboutSec .abSe1 p{
+    font-size: 15px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    text-align: left;
+}
+.AboutSec .abSe1 a{
+    margin-top: 20px;
+    justify-content: space-between;
+    text-decoration: none;
+    color: white;
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    display: inline-block;
+    padding: 15px;
+    transition: 0.3s;
+    transform: scale(0.9);
+    background-color: orange;
+}
+.AboutSec .abSe1 a:hover{
+    background-color: rgb(218, 149, 20);
+    color: black;
+}
+
+
+/* THIS IS SERVICE AREA CSS IN WEBPAGE */
+.SerSec{
+    width: 100%;
+    margin-top: 200px;
+}
+
+.SerSec h1{
+    font-size: 45px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+}
+.SerSec .SerSec_div{
+    margin-top: 50px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    box-sizing: border-box;
+}
+.SerSec .item1{
+    height: 250px;
+    width: 32.5%;
+    background-color: rgb(71, 71, 229);
+    border: 1px solid black;
+    border-radius: 5px;
+    transition: 0.3s;
+    color: white;
+}
+.SerSec .item2{
+    height: 250px;
+    width: 32.5%;
+    background-color: rgb(65, 142, 95);
+    border: 1px solid black;
+    border-radius: 5px;
+    transition: 0.3s;
+    color: white;
+}
+.SerSec .item3{
+    height: 250px;
+    width: 32.5%;
+    background-color: rgb(198, 149, 58);
+    border: 1px solid black;
+    border-radius: 5px;
+    transition: 0.3s;
+    color: white;
+}
+.SerSec .item4{
+    height: 250px;
+    width: 32.5%;
+    background-color: rgb(204, 93, 204);
+    border: 1px solid black;
+    border-radius: 5px;
+    transition: 0.3s;
+    color: white;
+}
+.SerSec .item5{
+    height: 250px;
+    width: 32.5%;
+    background-color: rgb(160, 139, 72);
+    border: 1px solid black;
+    border-radius: 5px;
+    transition: 0.3s;
+    color: white;
+}
+.SerSec .item6{
+    height: 250px;
+    width: 32.5%;
+    background-color: rgb(0, 0,0,.4);
+    border: 1px solid black;
+    border-radius: 5px;
+    transition: 0.3s;
+    color: white;
+}
+.SerSec .item1:hover{
+    background-color: blue;
+    color: white;
+
+}
+.SerSec .item2:hover{
+    background-color: green;
+    color: white;
+
+}
+.SerSec .item3:hover{
+    background-color: orange;
+    color: white;
+
+}
+.SerSec .item4:hover{
+    background-color: purple;
+    color: white;
+
+}
+.SerSec .item5:hover{
+    background-color: goldenrod;
+    color: white;
+
+}
+.SerSec .item6:hover{
+    background-color: rgb(43, 41, 41);
+    color: white;
+
+}
+
+.SerSec .item1 h1{
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+}
+.SerSec .item2 h1{
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+}
+.SerSec .item3 h1{
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+}
+.SerSec .item4 h1{
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+}
+.SerSec .item5 h1{
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+}
+.SerSec .item6 h1{
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+}
+.SerSec .item1 p{
+    font-size: 10px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+}
+.SerSec .item2 p{
+    font-size: 10px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+}
+.SerSec .item3 p{
+    font-size: 10px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+}
+.SerSec .item4 p{
+    font-size: 10px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+}
+.SerSec .item5 p{
+    font-size: 10px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+}
+.SerSec .item6 p{
+    font-size: 10px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+}
+.SerSec .item1 a{
+    text-decoration: none;
+    color: white;
+    background-color: black;
+    text-align: center;
+    padding: 15px;
+    border-radius: 5px;
+    margin-left: 175px;
+    display: inline-block;
+    margin-top: 100px;
+}
+.SerSec .item2 a{
+    text-decoration: none;
+    color: white;
+    background-color: black;
+    text-align: center;
+    padding: 15px;
+    border-radius: 5px;
+    margin-left: 175px;
+    display: inline-block;
+    margin-top: 100px;
+}
+.SerSec .item3 a{
+    text-decoration: none;
+    color: white;
+    background-color: black;
+    text-align: center;
+    padding: 15px;
+    border-radius: 5px;
+    margin-left: 175px;
+    display: inline-block;
+    margin-top: 100px;
+}
+.SerSec .item4 a{
+    text-decoration: none;
+    color: white;
+    background-color: black;
+    text-align: center;
+    padding: 15px;
+    border-radius: 5px;
+    margin-left: 175px;
+    display: inline-block;
+    margin-top: 100px;
+}
+.SerSec .item5 a{
+    text-decoration: none;
+    color: white;
+    background-color: black;
+    text-align: center;
+    padding: 15px;
+    border-radius: 5px;
+    margin-left: 175px;
+    display: inline-block;
+    margin-top: 100px;
+}
+.SerSec .item6 a{
+    text-decoration: none;
+    color: white;
+    background-color: black;
+    text-align: center;
+    padding: 15px;
+    border-radius: 5px;
+    margin-left: 175px;
+    display: inline-block;
+    margin-top: 100px;
+}
+.SerSec .item1 a:hover{
+    background-color: white;
+    color: black;
+}
+.SerSec .item2 a:hover{
+    background-color: white;
+    color: black;
+}
+.SerSec .item3 a:hover{
+    background-color: white;
+    color: black;
+}
+.SerSec .item4 a:hover{
+    background-color: white;
+    color: black;
+}
+.SerSec .item5 a:hover{
+    background-color: white;
+    color: black;
+}
+.SerSec .item6 a:hover{
+    background-color: white;
+    color: black;
+}
+
+
+/* THIS IS THE CONTACT SECTION AREA CSS */
+
+.CosSec{
+    width: 100%;
+    margin-top: 100px
+}
+
+.CosSec h2{
+    font-size: 35px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+}
+.CosSec_div{
+    width: 400px;
+    margin: 0 auto;
+}
+.CosSec_div input{
+    width: 100%;
+    border: 2px solid black;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+}
+.CosSec_div textarea{
+    width: 100%;
+    border: 2px solid black;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+}
+.CosSec_div label{
+    font-size: 15px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+}
+.CosSec_div input::placeholder{
+    font-size: 10px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+}
+.CosSec_div textarea::placeholder{
+    font-size: 10px;
+    font-weight: 600;
+    font-family: "Poppins", sans-serif;
+}
+
+.CosSec_div select{
+    width: 100%;
+    border: 2px solid black;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+.CosSec_div select option{
+    font-size: 20px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+}
+.CosSec_div button{
+    font-size: 20px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    border-radius: 5px;
+    box-sizing: border-box;
+    margin-left: 75px;
+}
+.CosSec_div button:hover{
+    background-color: white;
+    color: black;
+}
+
+
+
+/* THIS IS FOOTER SECTION CSS OF THIS WEB PAGE */
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    margin-top: 75px;
+    box-sizing: border-box;
+    font-size: 20px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+}
+footer ul{
+    text-align: center;
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    gap: 35px;
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    transform: scale(0.7);
+}
+footer ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    font-weight: 400;
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+    background-color: white;
+    padding: 10px;
+}
+footer ul li a:hover{
+    background-color: gray;
+    color: white;
+}
